@@ -131,3 +131,10 @@ p{margin:.65rem 0 1rem}
   .contact{align-items:start;flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+.briefboard-feature{margin-top:clamp(1rem,2.4vw,2rem);border-top-color:var(--cobalt)}
+.briefboard-flow{display:grid;gap:.45rem}
+.briefboard-flow details{min-width:0;background:var(--white);border:1px solid #b2b9c9}
+.briefboard-flow summary{padding:.68rem .75rem;cursor:pointer;font-weight:700;color:var(--cobalt);line-height:1.35}
+.briefboard-flow summary span{font-size:.76em;margin:0 .28rem 0 .19rem}
+.briefboard-flow details p{border-top:1px solid #d5d0c3;padding:.62rem .75rem;margin:0;font-size:.92rem;line-height:1.47;overflow-wrap:anywhere}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Uzair | Applied AI &amp; Software Engineering</title>
-<meta name="description" content="Muhammad Uzair, applied AI developer in Paris. Explore PolicyDesk, selected software projects, and the engineering decisions behind them.">
+<meta name="description" content="Muhammad Uzair, applied AI developer in Paris. Explore PolicyDesk, Briefboard, and the engineering decisions behind these projects.">
 <meta name="theme-color" content="#f6f2e7">
 <link rel="canonical" href="https://uzair272.github.io/portfolio/">
 <link rel="stylesheet" href="portfolio.css">
@@ -14,7 +14,7 @@
 <header class="wrap masthead">
   <a class="brand" href="#top"><span class="monogram" aria-hidden="true">MU</span><span>Muhammad Uzair</span></a>
   <nav aria-label="Main"><a href="#work">Work</a><a href="#archive">Archive</a><a href="#about">About</a></nav>
-  <a class="resume" href="Muhammad_Uzair_AI_Developer_CV.pdf">Résumé</a>
+  <a class="resume" href="Muhammad_Uzair_Full_Stack_CV_Public.pdf">Résumé</a>
 </header>
 <main id="main">
 <section class="wrap hero" id="top" aria-labelledby="headline">
@@ -72,6 +72,32 @@
       </div>
     </div>
   </article>
+  <article class="feature briefboard-feature" id="briefboard" aria-labelledby="briefboard-heading">
+    <div class="feature-copy">
+      <p class="eyebrow badge">Full-stack · Multi-user agency workspace</p>
+      <h3 id="briefboard-heading">Briefboard</h3>
+      <p>A web agency needs one place for requests, delivery checks and handoffs. Briefboard moves client briefs from intake to delivery while keeping shared messages separate from staff notes.</p>
+      <ul class="proof-list">
+        <li><strong>Accounts:</strong> Administrators create client or staff accounts. A new user signs in with a temporary password and chooses a new one before seeing their workspace.</li>
+        <li><strong>Delivery:</strong> Clients see only their own briefs and shared messages. Staff move work through five stages, record reviews, and export delivery metrics as CSV.</li>
+        <li><strong>Engineering:</strong> Node.js HTTP API, SQLite persistence and server-side role and ownership checks. Eighteen automated tests cover the workflow, accounts and persistence.</li>
+      </ul>
+      <p class="stack">NODE.JS / SQLITE / VANILLA JS / NODE TEST RUNNER</p>
+      <!-- Once the repository returns HTTP 200 without signing in, insert:
+      <div class="actions"><a class="button primary" href="https://github.com/Uzair272/Briefboard">Code &amp; local setup</a></div>
+      -->
+    </div>
+    <div class="inspector" aria-labelledby="briefboard-flow-heading">
+      <div class="inspector-head"><span class="label">Brief to delivery</span><span class="stamp">Illustrative</span></div>
+      <h4 id="briefboard-flow-heading">One brief, three perspectives.</h4>
+      <p class="muted">A walkthrough with fictional data, not a live login or backend.</p>
+      <div class="briefboard-flow">
+        <details open><summary><span>01</span> Admin creates the account</summary><p>The admin assigns the Client role and shares a temporary password privately. There’s no invitation email or default account.</p></details>
+        <details><summary><span>02</span> Client submits a request</summary><p>After choosing a new password at first sign-in, the client submits a bilingual landing page brief and starts a shared discussion. Other client briefs and internal staff notes stay out of view.</p></details>
+        <details><summary><span>03</span> Staff review and deliver</summary><p>Staff move the brief through planning, work and review. Unchecked review items block delivery. After delivery, the change is recorded in history and reflected in Insights.</p></details>
+      </div>
+    </div>
+  </article>
   <div class="work-grid">
     <article class="card">
       <p class="eyebrow">Deployment · Epitech team project</p><h3>Trinity Market</h3>
@@ -110,7 +136,7 @@
 </section>
 <section class="wrap contact" id="contact" aria-labelledby="contact-heading">
   <div><p class="eyebrow">04 / Contact</p><h2 id="contact-heading">Let’s talk about the work.</h2></div>
-  <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/muhammaduzairajmal/">LinkedIn</a><a class="button secondary" href="Muhammad_Uzair_AI_Developer_CV.pdf">Résumé PDF</a></div>
+  <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/muhammaduzairajmal/">LinkedIn</a><a class="button secondary" href="Muhammad_Uzair_Full_Stack_CV_Public.pdf">Résumé PDF</a></div>
 </section>
 </main>
 <footer class="wrap footer"><span>Muhammad Uzair · Paris</span><a href="#top">Back to top</a></footer>
