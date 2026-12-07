@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PolicyDesk · Evaluation</title><link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="evaluation.css"><script defer src="demo.js"></script><script defer src="evaluation.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="brand" href="index.html"><span>MU</span> Portfolio</a><nav aria-label="Main"><a href="demo.html">Try PolicyDesk ↗</a></nav></header>
+<main id="main" class="wrap eval">
+<p class="eyebrow">ENGINEERING NOTE · REPRODUCIBLE EVALUATION</p><h1>What gets <em>tested.</em></h1>
+<p class="lede">Compare the first lexical match with the version-aware engine, using the same sample policies and the same questions. A case passes only when the outcome and exact cited clause IDs match the fixture.</p>
+<button type="button" class="button primary" id="run">Run the comparison</button>
+<p id="summary" class="summary" aria-live="polite">Ready to run. No network request is made.</p>
+<div class="table-wrap" aria-label="Evaluation results" tabindex="0">
+<table><caption>Hand-written synthetic scenarios · not a production benchmark</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Expected</th><th scope="col">First match</th><th scope="col">PolicyDesk</th></tr></thead><tbody id="results"></tbody></table>
+</div>
+<p class="note">The baseline ignores effective dates, geography and authority, and cannot explicitly abstain or detect conflicts. These fixtures were chosen to exercise those decisions. Neither score measures performance on live customer traffic.</p>
+</main><footer class="wrap footer"><span>Muhammad Uzair</span><span>PolicyDesk</span></footer></body></html>
