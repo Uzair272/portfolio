@@ -2,53 +2,117 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Uzair | AI Developer in Paris</title>
-<meta name="description" content="Muhammad Uzair, AI developer and Epitech MSc student in Paris. Explore an LLM-powered support chatbot, a browser-based policy demo, and selected projects.">
+<title>Muhammad Uzair | Applied AI &amp; Software Engineering</title>
+<meta name="description" content="Muhammad Uzair, applied AI developer in Paris. Explore PolicyDesk, selected software projects, and the engineering decisions behind them.">
+<meta name="theme-color" content="#f6f2e7">
+<link rel="canonical" href="https://uzair272.github.io/portfolio/">
 <link rel="stylesheet" href="portfolio.css">
+<script src="portfolio.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top">
-<a class="brand" href="#" aria-label="Muhammad Uzair, home"><span>MU</span> Muhammad Uzair</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<header class="wrap masthead">
+  <a class="brand" href="#top"><span class="monogram" aria-hidden="true">MU</span><span>Muhammad Uzair</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#archive">Archive</a><a href="#about">About</a></nav>
+  <a class="resume" href="Muhammad_Uzair_AI_Developer_CV.pdf">Résumé</a>
 </header>
 <main id="main">
-<section class="wrap hero" aria-labelledby="headline">
-<div>
-<p class="eyebrow"><span class="dot"></span> Paris, France · Open to part-time CDI</p>
-<h1 id="headline">AI that shows<br>its <em>work.</em></h1>
-<p class="lede">I’m Muhammad Uzair, an AI developer and Epitech MSc student. I build applications with Python and language models, and test what happens when the answers aren’t obvious.</p>
-<div class="actions"><a class="button primary" href="https://github.com/Uzair272/PolicyDesk">View chatbot on GitHub</a><a class="button secondary" href="Muhammad_Uzair_AI_Developer_CV.pdf">View résumé</a></div>
-</div>
-<aside class="sample" aria-label="Illustrative interaction from the local LLM chatbot">
-<div class="sample-bar"><span><i></i><i></i><i></i></span><span>LOCAL CHATBOT · EXAMPLE</span></div>
-<div class="sample-body"><p class="prompt">When will an approved refund arrive?</p><p class="response"><span>NORTHLINE SUPPLY · FICTIONAL POLICY</span>Approved refunds are issued within five business days after inspection.</p><div class="sample-foot"><span>Ask a follow-up</span><span>Inspect retrieved sources</span></div></div>
-</aside>
+<section class="wrap hero" id="top" aria-labelledby="headline">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span> Paris, France <span class="divider">/</span> Applied AI &amp; Software Engineering</p>
+    <h1 id="headline">AI that shows<br>its <em>work.</em></h1>
+    <p class="lede">I’m Muhammad Uzair, an applied AI developer and MSc student at Epitech Paris. I’m interested in making model answers easier to check, tracing where they went wrong, and building the software around them.</p>
+    <div class="actions"><a class="button primary" href="#policydesk">Inspect PolicyDesk</a><a class="button secondary" href="https://github.com/Uzair272">GitHub</a></div>
+  </div>
+  <aside class="blueprint" aria-labelledby="blueprint-title">
+    <div class="blueprint-bar"><span>ENGINEERING NOTEBOOK</span><span>FIG. 01</span></div>
+    <h2 id="blueprint-title">From a question<br>to its source.</h2>
+    <ol class="trace">
+      <li><span>01</span><div><strong>Retrieve</strong><small>Find the relevant policy passages.</small></div></li>
+      <li><span>02</span><div><strong>Generate</strong><small>Stream a reply from a local model.</small></div></li>
+      <li><span>03</span><div><strong>Inspect</strong><small>See what was cited, and what wasn’t.</small></div></li>
+    </ol>
+    <div class="blueprint-foot"><span>CASE FILE / POLICYDESK</span><span>PYTHON · SQLITE · OLLAMA</span></div>
+  </aside>
 </section>
+<div class="wrap facts" aria-label="At a glance">
+  <div><strong>~14 months</strong><span>Generative AI development</span></div>
+  <div><strong>Epitech Paris</strong><span>MSc International IT</span></div>
+  <div><strong>Python / JS</strong><span>AI applications &amp; web engineering</span></div>
+</div>
+
 <section class="wrap section" id="work" aria-labelledby="work-heading">
-<div class="section-head"><p class="eyebrow">01 / Selected work</p><h2 id="work-heading">What I’ve built</h2></div>
-<article class="feature">
-<div class="feature-copy">
-<p class="eyebrow">FEATURED · LLM APPLICATION</p><h3>PolicyDesk Support Chat</h3>
-<p>A customer-support chatbot that streams replies from a real language model, remembers follow-up questions and searches fictional policies or documents you upload. It shows which passages the model cited and which it only received as context. The app runs locally with Python and Ollama; six integration tests passed from the published repository.</p>
-<div class="tags"><span>Python</span><span>Ollama</span><span>SQLite</span><span>Document retrieval</span></div>
-<a class="textlink" href="https://github.com/Uzair272/PolicyDesk">Code and local setup</a> <a class="textlink" style="margin-left:12px" href="https://github.com/Uzair272/PolicyDesk/blob/main/MODEL_TEST.md">Real model test notes</a>
-</div>
-<div class="feature-diagram" aria-label="Workflow: retrieve policy passages, stream a model reply, show the evidence">
-<span class="flow"><b>01</b> Retrieve policy passages</span><span class="flow"><b>02</b> Stream a real model reply</span><span class="flow"><b>03</b> Show cited and retrieved sources</span>
-</div>
-</article>
-<div class="work-grid">
-<article class="work-card"><p class="eyebrow">INTERACTIVE · NO LLM</p><h3>PolicyDesk Policy QA</h3><p>A separate browser demo that compares policy dates, regions and authority. If two equally authoritative rules conflict, it shows both instead of choosing one.</p><div class="tags"><span>JavaScript</span><span>Conflict detection</span></div><p><a class="textlink" href="demo.html">Try the browser demo</a> · <a class="textlink" href="evaluation.html">See the evaluation</a></p></article>
-<article class="work-card"><p class="eyebrow">TEAM PROJECT · DEVOPS</p><h3>Trinity Market</h3><p>Worked on a containerized web application at Epitech. The delivery workflow included a health check, automated tests, Docker Compose and separate GitLab CI deployments for development and production.</p><div class="tags"><span>Docker</span><span>GitLab CI</span><span>Node.js</span></div></article>
-<article class="work-card"><p class="eyebrow">ACADEMIC PROJECT · APPLIED ML</p><h3>MediSure AI</h3><p>Collaborated on a prototype for flagging potentially anomalous healthcare claims. The work combined structured claim data, anomaly detection and explanations for flagged records.</p><div class="tags"><span>Python</span><span>XGBoost</span><span>SHAP</span></div></article>
-</div>
+  <div class="section-head"><p class="eyebrow">01 / Selected work</p><h2 id="work-heading">What I can show.</h2></div>
+  <article class="feature" id="policydesk">
+    <div class="feature-copy">
+      <p class="eyebrow badge">Flagship · Local LLM application</p>
+      <h3>PolicyDesk Support Chat</h3>
+      <p>Support answers need more than a plausible sentence. PolicyDesk retrieves written policies, streams a model’s answer and shows which passages the model cited. Uncited passages remain visible but are labeled separately.</p>
+      <ul class="proof-list">
+        <li><strong>What’s inside:</strong> Python server, SQLite conversation history, per-session document imports and an Ollama-compatible model.</li>
+        <li><strong>What I checked:</strong> Six integration tests passed on Windows and from a fresh clone. A separate local-model run tested follow-ups and document imports.</li>
+        <li><strong>Where it breaks:</strong> A valid citation ID doesn’t prove the answer is right. The small model sometimes skipped citations. The UI shows that rather than guessing.</li>
+      </ul>
+      <div class="actions"><a class="button primary" href="https://github.com/Uzair272/PolicyDesk">Code &amp; local setup</a><a class="button secondary" href="https://github.com/Uzair272/PolicyDesk/blob/main/MODEL_TEST.md">Model test notes</a></div>
+    </div>
+
+    <div class="inspector" aria-labelledby="example-heading">
+      <div class="inspector-head"><span class="label">Evidence inspector</span><span class="stamp">Illustrative</span></div>
+      <h4 id="example-heading">Same interface, three situations.</h4>
+      <p class="muted">A walkthrough using fictional policy examples. It doesn’t call a model.</p>
+      <div class="example-controls" hidden aria-label="Choose a situation">
+        <button type="button" aria-pressed="true" aria-controls="example-refund" data-example="refund">Policy question</button>
+        <button type="button" aria-pressed="false" aria-controls="example-followup" data-example="followup">Follow-up</button>
+        <button type="button" aria-pressed="false" aria-controls="example-unknown" data-example="unknown">Unknown order</button>
+      </div>
+      <div class="example-stack" aria-live="polite">
+        <div class="example" id="example-refund"><p class="prompt">When will an approved refund arrive?</p><p class="answer">Approved refunds are issued within five business days after inspection.</p><details><summary>Inspect the retrieved passage</summary><p>Northline Supply’s fictional refund policy gives a five-business-day window after inspection. Retrieved evidence is not the same as a model citation.</p></details></div>
+        <div class="example" id="example-followup"><p class="prompt">And if it hasn’t appeared in my bank yet?</p><p class="answer">After a refund is issued, the bank can take another two to five business days to post it.</p><details><summary>Why the previous question matters</summary><p>The app includes recent conversation turns so the model can tell that “it” means the refund, not a shipment or new order.</p></details></div>
+        <div class="example" id="example-unknown"><p class="prompt">Where is order #12345?</p><p class="answer">I can explain the store’s policies, but I can’t look up a specific order.</p><details><summary>What the app can access</summary><p>This portfolio project has fictional policies and session imports, not a connection to customer order or payment records.</p></details></div>
+      </div>
+    </div>
+  </article>
+  <div class="work-grid">
+    <article class="card">
+      <p class="eyebrow">Deployment · Epitech team project</p><h3>Trinity Market</h3>
+      <p>Worked on getting a containerized web app from local development to separate dev and production deployments. The delivery workflow included a health check, automated tests, Docker Compose and GitLab CI.</p>
+      <p class="stack">NODE.JS / DOCKER COMPOSE / GITLAB CI</p>
+    </article>
+    <article class="card">
+      <p class="eyebrow">Applied ML · Final-year team project</p><h3>MediSure AI</h3>
+      <p>Co-developed a healthcare platform that flags potentially anomalous insurance claims. The work combined XGBoost and Isolation Forest with SHAP explanations so a reviewer could see why a claim was flagged.</p>
+      <p class="stack">PYTHON / XGBOOST / ISOLATION FOREST / SHAP</p>
+    </article>
+    <article class="card">
+      <p class="eyebrow">Interactive · No LLM required</p><h3>PolicyDesk Policy QA</h3>
+      <p>Different dates or countries can mean different answers. This browser-only rules engine picks the applicable policy version or flags a conflict when equally authoritative clauses disagree.</p>
+      <p class="inline-links"><a href="demo.html">Try the browser demo</a><a href="evaluation.html">See the synthetic evaluation</a></p>
+    </article>
+  </div>
 </section>
-<section class="wrap section about" id="about">
-<div class="section-head"><p class="eyebrow">02 / About</p><h2>Background</h2></div>
-<div><p>I’m pursuing an MSc in International IT at Epitech Paris after a BS in Computer Science from FAST-NUCES. I spent 18 months at Entra Cloud working in generative AI, including data annotation and LLM-related workflows.</p><p>I’m looking for a part-time salaried role in Paris where I can help with AI application development, model evaluation or backend integrations.</p><div class="tags"><span>Python</span><span>RAG</span><span>LangChain / LangGraph</span><span>Docker</span><span>SQL</span></div></div>
+
+<section class="wrap section" id="archive" aria-labelledby="archive-heading">
+  <div class="section-head split"><div><p class="eyebrow">02 / From the earlier portfolio</p><h2 id="archive-heading">An engineering archive.</h2></div><p class="muted">Earlier work in interfaces, API orchestration, and lower-level software. These are projects and prototypes, not production-service claims.</p></div>
+  <div class="archive-list">
+    <article><span class="index" aria-hidden="true">A</span><div><h3>DualCity Environmental Dashboard</h3><p>Compares weather and air quality between cities. Resolves coordinates first, fetches several datasets in parallel, and switches units without another request.</p></div><a href="https://github.com/Uzair272/DualCityEnvDashboard">View source</a></article>
+    <article><span class="index" aria-hidden="true">B</span><div><h3>OrbitStay</h3><p>A fictional space-hotel concept, built without a framework. Includes a responsive gallery, a persistent light/dark theme and a booking interaction.</p></div><a href="https://github.com/Uzair272/OrbitStay">View source</a></article>
+    <article><span class="index" aria-hidden="true">C</span><div><h3>EduSense</h3><p>A student attendance system with admin, teacher and student workflows, including manual and webcam-based attendance paths.</p></div><span class="archive-type">Computer vision</span></article>
+    <article><span class="index" aria-hidden="true">D</span><div><h3>Campus Portal &amp; NASM File Reader</h3><p>Two earlier projects: a student activity portal and an assembly file-reading exercise.</p></div><div class="archive-links"><a href="https://github.com/Uzair272/Student-Activity-Portal-2">Campus source</a><a href="https://github.com/Uzair272/NASM-File-Reader">NASM source</a></div></article>
+  </div>
 </section>
-<section class="wrap contact" id="contact"><div><p class="eyebrow">03 / Contact</p><h2>Let’s talk.</h2><p>Available for a part-time CDI alongside my studies.</p></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/muhammaduzairajmal/">LinkedIn ↗</a><a class="button secondary" href="https://github.com/Uzair272">GitHub ↗</a></div></section>
+
+<section class="wrap section" id="about" aria-labelledby="about-heading">
+  <div class="section-head"><p class="eyebrow">03 / Background</p><h2 id="about-heading">What I bring to a team.</h2></div>
+  <div class="about-grid">
+    <div><h3>Entra Cloud</h3><p class="eyebrow">Generative AI developer · about 14 months</p><p>Integrated AI features using Python and external APIs, prepared and annotated data, and documented recurring issues found while reviewing model outputs.</p></div>
+    <div><h3>Epitech Paris / FAST-NUCES</h3><p class="eyebrow">MSc International IT / BS Computer Science</p><p>At Epitech I worked on software delivery with Docker and GitLab CI. My computer science degree at FAST-NUCES included the MediSure AI team project.</p></div>
+  </div>
+</section>
+<section class="wrap contact" id="contact" aria-labelledby="contact-heading">
+  <div><p class="eyebrow">04 / Contact</p><h2 id="contact-heading">Let’s talk about the work.</h2></div>
+  <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/muhammaduzairajmal/">LinkedIn</a><a class="button secondary" href="Muhammad_Uzair_AI_Developer_CV.pdf">Résumé PDF</a></div>
+</section>
 </main>
-<footer class="wrap footer"><span>Muhammad Uzair</span><span>Paris, France</span></footer>
-</body></html>
+<footer class="wrap footer"><span>Muhammad Uzair · Paris</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
